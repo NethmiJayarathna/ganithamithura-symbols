@@ -51,7 +51,7 @@ def create_sample_data(n_samples=1000):
     }
 
     for i in range(n_samples):
-        grade = np.random.randint(1, 13)
+        grade = np.random.randint(1, 4)  # Grades 1-3
 
         # Generate correlated score and level
         level = np.random.choice([1, 2, 3], p=[0.35, 0.45, 0.20])
@@ -226,7 +226,7 @@ def train_models(data_path=None, output_dir='models/performance_metrics',
         'user_id': 'test_student',
         'avg_score': 75.0,
         'avg_time': 65.0,
-        'grade': 5
+        'grade': 2
     }
 
     logger.info(f"\nTest student data: {test_student}")

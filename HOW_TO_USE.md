@@ -66,10 +66,10 @@ Enter the average time in seconds (e.g., 65 means 65 seconds or about 1 minute).
 #### 4.4 Grade Level
 ```
 🎓 Grade Level:
-   The student's current grade (1-12)
-Grade Level (1-12): 5
+   The student's current grade (1-3)
+Grade Level (1-3): 2
 ```
-Enter a grade from 1 to 12.
+Enter a grade from 1 to 3.
 
 ### Step 5: Review and Confirm
 
@@ -80,7 +80,7 @@ INPUT SUMMARY
   Student ID:     mike_3421
   Average Score:  75.0
   Average Time:   65.0 seconds
-  Grade Level:    5
+  Grade Level:    2
 
 Proceed with prediction? (yes/no): yes
 ```
@@ -173,8 +173,8 @@ $ python predict_performance.py
   Average Time (seconds): 35
 
   🎓 Grade Level:
-     The student's current grade (1-12)
-  Grade Level (1-12): 8
+     The student's current grade (1-3)
+  Grade Level (1-3): 3
 
 ──────────────────────────────────────────────────────────────────────
   INPUT SUMMARY
@@ -182,7 +182,7 @@ $ python predict_performance.py
   Student ID:     alice_100
   Average Score:  92.0
   Average Time:   35.0 seconds
-  Grade Level:    8
+  Grade Level:    3
 
   Proceed with prediction? (yes/no): yes
 
@@ -240,7 +240,7 @@ $ python predict_performance.py
 **Error: Invalid input**
 - Make sure scores are between 0-100
 - Make sure times are positive numbers
-- Make sure grades are between 1-12
+- Make sure grades are between 1-3
 
 **Import errors**
 - Solution: Install dependencies: `pip install -r requirements.txt`

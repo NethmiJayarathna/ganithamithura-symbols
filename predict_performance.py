@@ -129,12 +129,12 @@ def get_student_data():
 
     # Get grade level
     print("\n  🎓 Grade Level:")
-    print("     The student's current grade (1-12)")
+    print("     The student's current grade (1-3)")
     grade = get_valid_input(
-        "Grade Level (1-12)",
+        "Grade Level (1-3)",
         int,
         min_val=1,
-        max_val=12
+        max_val=3
     )
 
     return {

@@ -16,6 +16,7 @@ python predict_performance.py
 ```
 
 This will:
+
 1. Ask for student information (ID, score, time, grade)
 2. Show a summary of your input
 3. Display detailed prediction results with visualization
@@ -23,6 +24,7 @@ This will:
 5. Allow multiple predictions
 
 **Example Session:**
+
 ```
   Student ID: mike_3421
   Average Score (0-100): 75
@@ -46,6 +48,7 @@ python scripts/train_performance_models.py --sample
 ```
 
 This will:
+
 - Generate 2000 sample student records
 - Train all 6 ML models
 - Save models to `models/performance_metrics/`
@@ -59,10 +62,11 @@ python scripts/train_performance_models.py --data path/to/your/data.csv
 ```
 
 Your CSV should have columns:
+
 - `user_id` - Student identifier
 - `avg_score` - Average score (0-100)
 - `avg_time` - Average time in seconds
-- `grade` - Grade level (1-12)
+- `grade` - Grade level (1-3)
 - `level` - Performance level (1, 2, or 3)
 
 ## Making Predictions
@@ -114,6 +118,7 @@ python examples/performance_metrics_example.py
 ```
 
 This demonstrates:
+
 1. Training the system
 2. Single student prediction
 3. Batch prediction
@@ -155,11 +160,13 @@ This demonstrates:
 ## Performance Levels
 
 ### Levels
+
 - **Level 1**: Beginning proficiency (typically score 30-70)
 - **Level 2**: Intermediate proficiency (typically score 60-85)
 - **Level 3**: Advanced proficiency (typically score 75-100)
 
 ### Sublevels
+
 - **Starter**: Initial learning phase
 - **Explorer**: Developing skills
 - **Solver**: Competent problem solving
@@ -220,17 +227,20 @@ predictor.save_models('models/performance_metrics')
 ## Troubleshooting
 
 ### Models not loading?
+
 ```bash
 # Check if models exist
 ls -la models/performance_metrics/
 ```
 
 ### Low accuracy?
+
 - Ensure training data has balanced classes
 - Increase training data size
 - Check data quality
 
 ### High latency?
+
 - Models may not be optimized
 - Check system resources
 - Consider reducing ensemble size
@@ -245,6 +255,7 @@ ls -la models/performance_metrics/
 ## Support
 
 If you encounter issues:
+
 1. Check the logs for error messages
 2. Review the documentation
 3. Run the example script to verify setup

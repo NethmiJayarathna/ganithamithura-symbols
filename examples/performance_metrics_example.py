@@ -30,7 +30,7 @@ def example_training():
         'user_id': [f'student_{i}' for i in range(n_samples)],
         'avg_score': np.random.uniform(30, 100, n_samples),
         'avg_time': np.random.uniform(20, 150, n_samples),
-        'grade': np.random.randint(1, 12, n_samples),
+        'grade': np.random.randint(1, 4, n_samples),  # Grades 1-3
         'level': np.random.choice([1, 2, 3], n_samples, p=[0.4, 0.4, 0.2])
     })
 
@@ -65,7 +65,7 @@ def example_single_prediction(predictor):
         'user_id': 'mike_3421',
         'avg_score': 75.0,
         'avg_time': 65.0,
-        'grade': 5
+        'grade': 2
     }
 
     print(f"\nStudent Data:")
@@ -106,10 +106,10 @@ def example_batch_prediction(predictor):
 
     # Create batch of students
     students = [
-        {'user_id': 'student_a', 'avg_score': 45.0, 'avg_time': 90.0, 'grade': 3},
-        {'user_id': 'student_b', 'avg_score': 75.0, 'avg_time': 55.0, 'grade': 5},
-        {'user_id': 'student_c', 'avg_score': 92.0, 'avg_time': 35.0, 'grade': 8},
-        {'user_id': 'student_d', 'avg_score': 68.0, 'avg_time': 70.0, 'grade': 4},
+        {'user_id': 'student_a', 'avg_score': 45.0, 'avg_time': 90.0, 'grade': 1},
+        {'user_id': 'student_b', 'avg_score': 75.0, 'avg_time': 55.0, 'grade': 2},
+        {'user_id': 'student_c', 'avg_score': 92.0, 'avg_time': 35.0, 'grade': 3},
+        {'user_id': 'student_d', 'avg_score': 68.0, 'avg_time': 70.0, 'grade': 2},
     ]
 
     print(f"\nPredicting for {len(students)} students...\n")
@@ -180,7 +180,7 @@ def example_save_and_load(predictor):
         'user_id': 'test_student',
         'avg_score': 80.0,
         'avg_time': 50.0,
-        'grade': 6
+        'grade': 2
     }
 
     result = new_predictor.predict(test_student)

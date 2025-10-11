@@ -65,7 +65,7 @@ This will ask you for:
 - Student ID
 - Average Score (0-100)
 - Average Time (seconds)
-- Grade Level (1-12)
+- Grade Level (1-3)
 
 And provide:
 - Performance Level (1, 2, or 3)
@@ -77,10 +77,17 @@ And provide:
 
 ## Documentation
 
+📚 **[DOCUMENTATION_INDEX.md](DOCUMENTATION_INDEX.md)** - Complete documentation guide & navigation
+
+### Key Documents
+
+- **[HOW_TO_USE.md](HOW_TO_USE.md)** - Step-by-step guide with examples
+- **[MODELS_DETAILED_GUIDE.md](MODELS_DETAILED_GUIDE.md)** ⭐ - Complete model explanations with benefits/disadvantages
+- **[MODEL_COMPARISON_CHART.md](MODEL_COMPARISON_CHART.md)** - Quick model comparison tables
 - **[QUICK_START.md](QUICK_START.md)** - Fast setup and usage guide
 - **[IMPLEMENTATION_SUMMARY.md](IMPLEMENTATION_SUMMARY.md)** - Complete implementation overview
-- **[Performance Metrics README](src/performance_metrics/README.md)** - Module documentation
 - **[Integration Guide](docs/PERFORMANCE_METRICS_INTEGRATION.md)** - Integration instructions
+- **[Performance Metrics API](src/performance_metrics/README.md)** - Module documentation
 
 ## Example: Programmatic Usage
 
